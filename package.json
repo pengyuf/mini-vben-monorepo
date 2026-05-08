@@ -1,0 +1,13 @@
+{
+  "name": "mini-vben-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter ./apps/mini-app dev",
+    "build": "pnpm --filter ./apps/mini-app build"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
