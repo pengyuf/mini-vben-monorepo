@@ -1,9 +1,9 @@
 /**
  * 应用入口 - 模仿 web-antd 的入口结构
- * 使用 workspace 包：@mini-vben/core 和 @mini-vben/utils
+ * 使用 workspace 包：@mini-vben/preferences 和 @mini-vben/utils
  */
 
-import { initPreferences } from '@mini-vben/core';
+import { initPreferences } from '@mini-vben/preferences';
 import { createNamespace, logInfo, logSuccess, unmountGlobalLoading } from '@mini-vben/utils';
 
 import { createApp } from 'vue';
@@ -30,7 +30,7 @@ async function initApplication() {
     const namespace = createNamespace(APP_NAME, APP_VERSION);
     logInfo('app', `命名空间: ${namespace}`);
 
-    // 2. 初始化偏好设置（使用 @mini-vben/core）
+    // 2. 初始化偏好设置（使用 @mini-vben/preferences）
     await initPreferences({
         namespace,
         theme: 'light',

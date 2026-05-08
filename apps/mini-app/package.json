@@ -7,7 +7,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "@mini-vben/core": "workspace:*",
+    "@mini-vben/preferences": "workspace:*",
     "@mini-vben/utils": "workspace:*",
     "vue": "^3.5.0",
     "vue-router": "^5.0.0",

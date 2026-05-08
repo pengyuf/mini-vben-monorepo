@@ -23,7 +23,7 @@ import { onMounted } from "vue";
 
 const features = [
   { name: "pnpm workspace", desc: "Monorepo 包管理" },
-  { name: "@mini-vben/core", desc: "核心功能包（偏好设置）" },
+  { name: "@mini-vben/preferences", desc: "核心功能包（偏好设置）" },
   { name: "@mini-vben/utils", desc: "工具函数包" },
   { name: "Vue 3", desc: "前端框架" },
   { name: "Vue Router", desc: "路由管理" },
@@ -34,7 +34,7 @@ const workspaceGraph = `
   mini-vben-monorepo (root)
   ├── apps/
   │   └── mini-app/
-  │       ├── @mini-vben/core (workspace:*)
+  │       ├── @mini-vben/preferences (workspace:*)
   │       └── @mini-vben/utils (workspace:*)
   └── packages/
       ├── core/

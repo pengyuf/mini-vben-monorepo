@@ -35,7 +35,7 @@
           <tr>
             <td>核心包</td>
             <td>@vben/preferences</td>
-            <td>@mini-vben/core</td>
+            <td>@mini-vben/preferences</td>
           </tr>
           <tr>
             <td>工具包</td>

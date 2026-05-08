@@ -14,9 +14,9 @@ importers:
 
   apps/mini-app:
     dependencies:
-      '@mini-vben/core':
+      '@mini-vben/preferences':
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../../packages/preferences
       '@mini-vben/utils':
         specifier: workspace:*
         version: link:../../packages/utils
@@ -40,8 +40,17 @@ importers:
         specifier: ^6.0.0
         version: 6.4.2(yaml@2.8.4)
 
-  packages/core:
+  packages/core/preferences:
     dependencies:
+      '@mini-vben/utils':
+        specifier: workspace:*
+        version: link:../../utils
+
+  packages/preferences:
+    dependencies:
+      '@mini-vben-core/preferences':
+        specifier: workspace:*
+        version: link:../core/preferences
       '@mini-vben/utils':
         specifier: workspace:*
         version: link:../utils

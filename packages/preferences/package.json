@@ -1,0 +1,13 @@
+{
+  "name": "@mini-vben/preferences",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@mini-vben/utils": "workspace:*",
+    "@mini-vben-core/preferences": "workspace:*"
+  }
+}

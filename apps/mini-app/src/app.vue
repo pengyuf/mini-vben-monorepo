@@ -17,7 +17,7 @@
     </main>
 
     <footer class="footer">
-      <p>使用 workspace 包：@mini-vben/core, @mini-vben/utils</p>
+      <p>使用 workspace 包：@mini-vben/preferences, @mini-vben/utils</p>
     </footer>
   </div>
 </template>
